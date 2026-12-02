@@ -28,9 +28,11 @@ None: it only listens to laps (`race.lap`).
 
 ## Try it
 
+Needs the plugin tools next to this folder: `git clone https://github.com/bob9/fpv-race-pits-plugins ../fpv-race-pits-plugins`.
+
 ```sh
-node --test plugins/race-stats/test/
-python3 scripts/devhost.py plugins/race-stats --race --tool fastest_laps='{"limit": 3}' --tool pilot_stats='{"pilot": "Zippy"}'
+node --test test/
+python3 ../fpv-race-pits-plugins/scripts/devhost.py . --race --tool fastest_laps='{"limit": 3}' --tool pilot_stats='{"pilot": "Zippy"}'
 ```
 
 ## Changes
